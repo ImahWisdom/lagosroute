@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink: #0a1120;
+  --color-panel: #111a2e;
+  --color-panel-raised: #16213a;
+  --color-border: #253150;
+  --color-text: #e8edf6;
+  --color-muted: #8a97b3;
+  --color-accent: #4cc3f0;
+  --color-accent-dim: #1c3a4a;
+  --color-low: #34d399;
+  --color-medium: #fbbf24;
+  --color-high: #f87171;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(76, 195, 240, 0.06), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(76, 195, 240, 0.04), transparent 40%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+* {
+  scrollbar-color: var(--color-border) transparent;
+}
